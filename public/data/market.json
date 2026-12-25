@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:29:55.134Z",
+  "updatedAt": "2026-12-25T17:27:19.590Z",
   "assets": [
     {
       "ticker": "PETR4",
@@ -542,12 +542,6 @@
       "changePercent": -0.26
     },
     {
-      "ticker": "EKTR4",
-      "name": "ELEKTRO REDES S.A.",
-      "price": 33.5,
-      "changePercent": 0
-    },
-    {
       "ticker": "MGLU3",
       "name": "MAGAZINE LUIZA S.A.",
       "price": 8.96,
@@ -576,6 +570,12 @@
       "name": "BCO ABC BRASIL S.A.",
       "price": 23.61,
       "changePercent": 2.39
+    },
+    {
+      "ticker": "EKTR4",
+      "name": "ELEKTRO REDES S.A.",
+      "price": 33.5,
+      "changePercent": 0
     },
     {
       "ticker": "ALPA4",
@@ -1010,6 +1010,12 @@
       "changePercent": -0.7
     },
     {
+      "ticker": "HAPV3",
+      "name": "HAPVIDA PARTICIPACOES E INVESTIMENTOS SA",
+      "price": 5.16,
+      "changePercent": -3.73
+    },
+    {
       "ticker": "COCE5",
       "name": "CIA ENERGETICA DO CEARA - COELCE",
       "price": 32.26,
@@ -1020,12 +1026,6 @@
       "name": "CIA ENERGETICA DO CEARA - COELCE",
       "price": 29.2,
       "changePercent": 4.29
-    },
-    {
-      "ticker": "HAPV3",
-      "name": "HAPVIDA PARTICIPACOES E INVESTIMENTOS SA",
-      "price": 5.16,
-      "changePercent": -3.73
     },
     {
       "ticker": "BLAU3",
